@@ -1,0 +1,7 @@
+{
+  "name": "Political Card Maker India",
+  "description": "Professional political card maker website with BJP and Congress designs, photo upload, visual card editor, Razorpay and test gateways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
